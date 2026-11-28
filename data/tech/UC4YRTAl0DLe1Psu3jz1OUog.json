@@ -11,6 +11,60 @@
   ],
   "videos": [
     {
+      "id": "eEH5rO7eorI",
+      "title": "Un cône de 2,50 m fabriqué dans un Airbnb à Vegas",
+      "description": "Pour les 3 milliards de téléchargements de VLC, l'équipe arrive au CES de Las Vegas avec 10 téléphones et rien d'autre. Deux panneaux achetés au Home Depot, une scie sauteuse dans l'Airbnb, et voilà un cône de 2,50 m, avec un gyrophare parce que le bruit était interdit.\nÉpisode complet avec Jean-Baptiste Kempf, Steeve Morin et Mehdi Medjaoui 👉 https://www.youtube.com/watch?v=ezA82u5tHks\nConférence À la French le 3 décembre au Cnit Paris 👉 https://www.alafrench.org\n#VLC #CES #LasVegas #Tech #ALaFrench #Shorts",
+      "duration": "PT1M27S",
+      "published_at": "2026-11-28T20:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/eEH5rO7eorI/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "bLp3rTTVJKc",
+      "title": "Des talks de 4 minutes sur des sujets inutiles",
+      "description": "Le 3 décembre, c'est la conférence À la French : des invités qu'on voit rarement, des gens très suivis enfin en vrai, et des lightning talks de 4 minutes sur des sujets inutiles, donc indispensables.\nÉpisode complet avec Jean-Baptiste Kempf, Steeve Morin et Mehdi Medjaoui 👉 https://www.youtube.com/watch?v=ezA82u5tHks\nConférence À la French le 3 décembre au Cnit Paris 👉 https://www.alafrench.org\n#ALaFrenchConf #LightningTalks #Paris #Tech #ALaFrench #Shorts",
+      "duration": "PT49S",
+      "published_at": "2026-11-28T18:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/bLp3rTTVJKc/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "iv1sXOA5BgQ",
+      "title": "Sa démo plante devant 5 500 personnes",
+      "description": "Keynote de la DockerCon, 5 500 personnes dans la salle, et deux minutes avant de monter sur scène, la démo ne marche pas. On fait quoi ? On la fait en live quand même.\nÉpisode complet avec Jean-Baptiste Kempf, Steeve Morin et Mehdi Medjaoui 👉 https://www.youtube.com/watch?v=ezA82u5tHks\nConférence À la French le 3 décembre au Cnit Paris 👉 https://www.alafrench.org\n#Docker #Démo #Keynote #Tech #ALaFrench #Shorts",
+      "duration": "PT1M21S",
+      "published_at": "2026-11-28T17:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/iv1sXOA5BgQ/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "UFrSZQr_Zhw",
+      "title": "3 jours sans voir le jour à une conf à Vegas",
+      "description": "À AWS re:Invent, à Las Vegas, on peut passer trois jours sans voir dehors. Le jour où une petite fenêtre apparaît, il fait nuit, et c'est la crise d'angoisse.\nÉpisode complet avec Jean-Baptiste Kempf, Steeve Morin et Mehdi Medjaoui 👉 https://www.youtube.com/watch?v=ezA82u5tHks\nConférence À la French le 3 décembre au Cnit Paris 👉 https://www.alafrench.org\n#AWS #reInvent #LasVegas #Tech #ALaFrench #Shorts",
+      "duration": "PT40S",
+      "published_at": "2026-11-28T16:00:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/UFrSZQr_Zhw/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "ynrj83a__xQ",
+      "title": "Cyberpunk sur un PC de 1999",
+      "description": "Au salon IBC, le stand VLC et Kyber a fait tourner Cyberpunk sur un Pentium 3, dans une chambre d'ado des années 90 reconstituée. Pas de Pentium 4 : c'est de l'an 2000, ce serait tricher.\nÉpisode complet avec Jean-Baptiste Kempf, Steeve Morin et Mehdi Medjaoui 👉 https://www.youtube.com/watch?v=ezA82u5tHks\nConférence À la French le 3 décembre au Cnit Paris 👉 https://www.alafrench.org\n#VLC #Cyberpunk #RetroGaming #Tech #ALaFrench #Shorts",
+      "duration": "PT1M30S",
+      "published_at": "2026-11-28T14:30:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/ynrj83a__xQ/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "0lg9BjBvMog",
+      "title": "Il annonce sa conf au dernier moment, exprès",
+      "description": "La conférence VLC à Rome a été annoncée un mois et demi avant, au maximum. Pas par désorganisation : annoncée en juin, elle aurait attiré beaucoup trop de monde.\nÉpisode complet avec Jean-Baptiste Kempf, Steeve Morin et Mehdi Medjaoui 👉 https://www.youtube.com/watch?v=ezA82u5tHks\nConférence À la French le 3 décembre au Cnit Paris 👉 https://www.alafrench.org\n#VLC #Conférence #Organisation #Tech #ALaFrench #Shorts",
+      "duration": "PT47S",
+      "published_at": "2026-11-28T13:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/0lg9BjBvMog/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "ezA82u5tHks",
       "title": "Pourquoi 80% des confs tech Françaises vont disparaitre",
       "description": "Pourquoi les conférences tech sont en danger (le trio raconte les coulisses)\n\nVivatech, FOSDEM, AWS re:Invent, CES, DockerCon, Devoxx, apidays, AdoptAI, RAISE summit, GenerationAI, Cloud Native AI Summit,  chaque année, des milliers de développeurs, d'ingénieurs et de CTO se retrouvent dans des conférences tech. Mais derrière les keynotes et les badges, le modèle économique de ces événements est sous tension. En France, les conférences de taille moyenne, souvent associatives, ont de plus en plus de mal à vivre : l'AFUP vient de publier une lettre ouverte signée par plus de 80 organisateurs. Dans cet épisode, le trio d'À la French ouvre les coulisses d'un monde qu'il connaît de l'intérieur.\n\nJean-Baptiste Kempf, président de VideoLAN (VLC), et Steeve Morin, fondateur de ZML, donnent des talks dans le monde entier, de la DockerCon au CERN. Mehdi Medjaoui, fondateur d'apidays, organise des conférences qui réunissent plusieurs milliers de personnes à Paris, New York et dans 10 pays chaque année. Ensemble, ils expliquent pourquoi les éditeurs comme Google, AWS, Databricks ou Snowflake créent leur propre événement et assèchent les budgets de sponsoring, pourquoi envoyer un développeur une journée en conférence coûte environ 2 000 € à l’entreprise, et comment les tickets gratuits ont habitué le public à ne plus (jamais) payer les conférences indépendantes.\n\nOn parle aussi de ce qui fait une bonne conférence : la « 5e track » des couloirs, les non-conférences de l'open source, les démos live qui plantent devant 5 500 personnes, les paliers d'organisation de 30 à 1 500 participants, la rareté des grandes salles à Paris, et les 4 ans d'attente du Moscone Center à San Francisco. Jean-Baptiste raconte le stand VLC, du cône géant de 2,50 m au CES pour les 3 milliards de téléchargements jusqu'à Cyberpunk joué sur un Pentium 3 à l'IBC, et la chasse au trésor de la conférence VLC dans les rues de Rome.\n\nUn épisode pour toutes celles et ceux qui vont en conférence, y parlent ou en organisent, et pour comprendre ce qui se joue avant la conférence À la French du 3 décembre.\n\nAu programme de cette plongée en profondeur :\n\n- 💸 L'économie des conférences tech : sponsors qui créent leur propre événement, coût réel d'un développeur en conférence, tickets gratuits, et l'appel de l'AFUP pour sauver les confs associatives.\n- 🗺️ Le panorama des événements : FOSDEM, Capitole du Libre, dotConferences, Devoxx, Web Summit, GITEX, Vivatech, CES, NAB, AWS re:Invent, Dreamforce.\n- 🏗️ Organiser une conférence : les paliers de 30, 120, 300 et 1 500 personnes, le modèle de fédération d'apidays et Generation AI, la rareté des lieux à Paris.\n- 🎤 Le métier de speaker : la démo live qui plante, l'énergie que demande la scène, les panels trop préparés, le presenter view introuvable.\n- 🚧 Le stand VLC : cône géant au CES, Cyberpunk sur Pentium 3 à l'IBC, goodies, chasse au trésor à Rome, et les 25 ans de VLC au Grand Rex.\n- 🪦 Les conférences qui meurent : E3, NAB, et San Francisco envahi par les conférences IA.\n\n📢 Les Annonces À la French :\n\n- Rejoignez le Discord : Venez débattre, échanger et \"French maxer\" avec notre communauté de développeurs et d'ingénieurs (lien plus bas).\n- Le Tour À la French : Retrouvez nos prochaines dates de conférences en régions à l'écran pour venir nous rencontrer.\n- La Conférence du 3 décembre : Prenez vos places sur alafrench.org pour notre grande journée de rassemblement annuel.\n\n⏱ Chapitrage détaillé de l'épisode :\n- 00:00 - Introduction et le Discord À la French\n- 00:56 - Machines à conférences : l'énergie du speaker et la 5e track des couloirs\n- 08:36 - L'appel de l'AFUP et la triforce économique : sponsors, coût d'un développeur, tickets gratuits\n- 12:13 - De FOSDEM au CES : la carte des conférences tech\n- 16:55 - Fédérer les petites conférences : le modèle apidays et Generation AI\n- 18:57 - Organiser une conférence : les paliers de 30 à 1 500 personnes\n- 22:37 - Adopt AI, AI Action Summit et le positionnement AI for Science\n- 25:15 - Tech.Rocks, OSXP et la conférence À la French du 3 décembre\n- 28:49 - Démo live qui plante : la keynote DockerCon devant 5 500 personnes\n- 30:31 - Les non-conférences : Google Summer of Code Summit et unconferences\n- 36:11 - Les 25 ans de VLC au Grand Rex, le stand du cône au CES et Cyberpunk sur Pentium 3\n- 44:19 - La chasse au trésor de la conférence VLC à Rome\n- 46:55 - Kempf contre Kempf : faut-il encore aller en conférence en 2026 ?\n- 47:58 - Twilio, Stripe, AWS re:Invent, Dreamforce : les méga-conférences\n- 51:53 - Les conférences qui meurent : E3, NAB, San Francisco\n- 55:19 - Moquettes, badges, bouffe et panels : ce qui agace en conférence\n- 1:03:06 - Vos conférences préférées et nos prochaines dates : Tech.Rocks, Generation AI, À la French, OSXP\n\nSoutenez le podcast en vous abonnant à la chaîne, en likant la vidéo et en partageant cet épisode autour de vous.\n\n\nDiscord\nhttps://discord.gg/alafrench\nNewsletter\nhttps://tinyurl.com/3f8m2zyn",

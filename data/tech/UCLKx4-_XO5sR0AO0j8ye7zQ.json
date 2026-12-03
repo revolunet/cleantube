@@ -11,6 +11,15 @@
   ],
   "videos": [
     {
+      "id": "7QQL6z8EvVs",
+      "title": "Nod - Ce nouvel Agent IA vient de tuer Hermes (et les autres)",
+      "description": "n8n a sorti Nod, un nouvel agent IA personnel gratuit et open source, encore en research preview. Je l'ai installé sur un serveur et je lui ai donné mes mails, mon agenda et mon compte Amazon pour voir ce qu'il vaut vraiment.\n\nDans cette vidéo :\n- une vraie démo : le retour d'une poubelle sur Amazon, tout par WhatsApp\n- ce qu'il sait faire au quotidien (mails, agenda, PDF, workflows n8n)\n- ses 4 limites aujourd'hui\n- la sécurité : l'injection de prompt, et comment son « vigile » protège tes mots de passe\n- où il se place face à Instinct, Hermes et OpenClaw\n- comment l'installer (Mac, Mac mini ou serveur) et combien ça coûte\n- mon verdict : est-ce que je quitte Instinct ?\n\nVidéo sponsorisée par Hostinger. Nod est préinstallé sur leurs VPS (je conseille le KVM 4).\n🎁 Code promo SHUBHAMSHARMA : 10 % en plus sur les plans 12 et 24 mois, pour les nouveaux comptes.\n🔗  Le VPS avec Nod préinstallé : https://sharma.fr/nod\n\nLe site de Nod : https://nod.n8n.io\nMon guide complet de Hermes Agent : https://www.youtube.com/watch?v=TkT_B_S6wNY\n\nEt toi, tu donnerais tes mails et tes mots de passe à un agent IA ? Dis-le-moi en commentaire.\n\nCHAPITRES\n00:00 Introduction\n01:06 Nod, c'est quoi ?\n02:12 La démo : un retour Amazon par WhatsApp\n03:13 Au quotidien\n05:05 Les limites\n07:35 La sécurité\n10:49 Face à Instinct, Hermes et OpenClaw\n14:21 L'installer\n17:01 Le coût\n18:41 Mon verdict\n\n✉️  Rejoindre ma newsletter: https://sharma.fr/Newsletter?utm_source=youtube&utm_campaign=nod\n📅 S'inscrire en liste d'attente de mes workshops privés: https://sharma.fr/masterclass-privees?utm_source=youtube&utm_campaign=nod",
+      "duration": "PT20M2S",
+      "published_at": "2026-12-02T17:05:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/7QQL6z8EvVs/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "6KaScEihdxU",
       "title": "6 outils gratuits qui m'ont fait annuler mes abonnements",
       "description": "Twenty à la place de HubSpot, Cal.diy à la place de Calendly, Syncthing à la place de Dropbox, Dub à la place de Bitly, DocuSeal à la place de DocuSign et n8n à la place de Make ou Zapier. Installés une fois sur votre serveur, ils ne coûtent plus rien.\n\nPas besoin d'être technique : le tuto pas à pas pour tout installer avec Claude 👉 https://www.youtube.com/watch?v=v8hMT8HYoNk\n\n#opensource #ia #claude",

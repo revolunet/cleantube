@@ -12,6 +12,24 @@
   ],
   "videos": [
     {
+      "id": "ZK9EFCzkgoQ",
+      "title": "J'ai demandé à Sam Altman si l'IA allait nous tuer.",
+      "description": "Si l’intelligence devient presque gratuite, qu’est-ce qui sera encore rare dans dix ans ? C’est l’une des questions que j’ai posées à Sam Altman à San Francisco.\n\nOpenAI m’a invité à son DevDay et j’en ai profité pour retourner dans la ville où j’ai vécu deux ans. À peine de retour sur les quais, je me suis dit « En vrai, pourquoi pas revenir habiter ici ? »\n\nQuelques heures après mon premier trajet en Waymo, j’ai demandé à mon chauffeur Uber ce qu’il pensait des voitures sans chauffeur.\n\nPendant quinze jours, je vous emmène de San Francisco à la Silicon Valley, avec un détour par Hawaï. On explore les bureaux d’OpenAI, on déjeune chez Microsoft et on assiste à des combats de robots. Le dernier soir, je suis juste venu filmer un concours de robotique… et je me suis retrouvé dans le jury.\n\nEt vous, si vous aviez eu Sam Altman en face de vous, vous lui auriez demandé quoi ?\n\nCHAPITRES\n\n00:00 Et si je revenais vivre à San Francisco ?\n01:30 Quentin et le robot qu’on avale\n06:44 Mon premier trajet sans chauffeur en Waymo\n09:04 Ce que mon chauffeur Uber pense des Waymo\n13:41 Créer sa boîte avec des agents IA chez NanoCorp\n17:47 Je discute avec un manifestant devant le DevDay\n20:03 OpenAI présente les Dots au DevDay\n22:31 Katia Gil Guzman et le temps qu’on gagne avec l’IA\n28:34 Je montre mon Pip-Boy à Sam Altman\n30:23 Qu’est-ce qui sera rare dans dix ans ? Sam Altman répond\n32:20 Les risques de l’IA et la colère du public\n36:09 En aparté avec Sam Altman\n37:07 Thibault Sottiaux et les coulisses de Codex\n38:29 Un café dans les bureaux d’OpenAI\n39:55 Victor Storchan, d’Adobe Stock à Colossus\n45:12 Chez TAU Robotics, qui pilote le robot ménager ?\n51:41 De Mission à Civic Center, une rencontre en français\n56:31 Peut-on vivre au calme dans la baie ? Le débat avec Quentin\n1:00:45 Faut-il tout reconstruire ? Avec Fabien Penso chez Microsoft\n1:08:33 En route pour Stanford et Sand Hill Road\n1:13:37 Demain, je pars à Hawaï\n1:15:57 De Kona à Līhuʻe\n1:17:04 Kauaʻi vue du ciel\n1:18:53 Retour à San Francisco, réveil à 6 h pour NVIDIA\n1:20:53 Boardy, l’IA qui m’appelle au téléphone\n1:22:38 Et si on organisait des combats de robots à Paris ?\n1:27:01 Le Golden Gate dans le brouillard\n1:28:37 Comment Florin choisit les start-up à financer\n1:32:48 Le soir des combats chez REK\n1:36:37 Les combats de robots vus des tribunes\n1:40:32 La France a-t-elle vraiment du retard ?\n1:43:06 La Tech Week vaut-elle le détour ?\n1:45:04 Je me retrouve juré d’un concours de robotique\n1:49:01 Alors, est-ce que je reviens vivre ici ?\n\nCRÉDITS\n\nMerci à OpenAI pour l’invitation au DevDay et à toutes les personnes qui ont pris le temps de discuter avec moi.\n\nPillBot · Alex Luebke et Vivek Kumbhari, TED2024, images reprises par TN\nhttps://www.ted.com/talks/alex_luebke_vivek_kumbhari_how_you_could_see_inside_your_body_with_a_micro_robot\nCombats de robots · Images du tournage et extraits de la bande-annonce de REK\nhttps://rek.com/\nPortrait de Geoffrey Hinton · Vaughn Ridley / Collision via Sportsfile, recadrage par WikiPedant, habillage animé, CC BY 2.0\nhttps://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_at_Collision_2024_in_Toronto_(cropped).jpg\nhttps://creativecommons.org/licenses/by/2.0/\nPortrait de Peter Steinberger · LogicFlow99, recadrage via Wikimedia Commons, CC0\nImages et illustrations · Adobe, Shutterstock / The Next Web, Olga Russakovsky et al. (ImageNet), ServeTheHome, Nicolas Bustamante, Apple / Emojipedia\nMusiques · Epidemic Sound",
+      "duration": "PT1H50M18S",
+      "published_at": "2026-12-06T18:13:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZK9EFCzkgoQ/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "__Ojsl6jCbA",
+      "title": "Mais quel naufrage sur l’IA BFMTV.",
+      "description": "Debunkage d’un naufrage. Cette séquence sur BFMTV s’est bien déroulée en 2026 et c’est une catastrophe. Non un itw pas un modèle d’IA. Les réponses apportés en un test comme ça par ces modèles ne reflètent en rien une vérité générale de leur pensée pour tous. \n\nC’est un naufrage.",
+      "duration": "PT2M5S",
+      "published_at": "2026-12-06T08:33:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/__Ojsl6jCbA/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "M0UJg7O4Ko4",
       "title": "Une IA pour aider à guérir le cancer ? CellGemma",
       "description": "Une IA capable de simuler comment réagit une cellule humaine face à un médicament ? C’est possible et ça nous vient de Google qui a publié CellGemma en open source et ce type d’innovation pourrait changer la manière de créer des traitements , par exemple pour des cancers. \n\nJe t’explique tout dans cette vidéo.",

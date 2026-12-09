@@ -17,7 +17,7 @@ Le meilleur de YouTube en Français, sans distractions.
 
 | Chaîne | Description |
 |--------|-------------|
-| [ARTE Cinema](https://youtube.com/channel/UClo03hULFynpoX3w1Jv7fhw) | Tout le cinéma d'ARTE enfin disponible en intégralité, gratuitement et en VOSTFR sur une chaîne YouT... |
+| [ARTE Cinema - Films COMPLETS](https://youtube.com/channel/UClo03hULFynpoX3w1Jv7fhw) | Tout le cinéma d'ARTE enfin disponible en intégralité, gratuitement et en VF/VOSTFR sur une chaîne Y... |
 | [Des Toiles & Des Poils](https://youtube.com/channel/UC_pG8ExKXuWeqVyGasQkbMg) | Aller au cinéma dans les années 80, quand on est jeune, c'était faire place au rêve, sortir pour voi... |
 
 ### Courts Metrages

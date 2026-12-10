@@ -11,6 +11,42 @@
   ],
   "videos": [
     {
+      "id": "1DaDDToLGAE",
+      "title": "Pensez à un rectangle : on devine lequel",
+      "description": "Pensez à un rectangle. Il y a de fortes chances qu'il soit horizontal, deux fois plus large que haut : Hugo Duminil-Copin explique pourquoi nos intuitions ancrent les maths dans la vie de tous les jours.\n\nÉpisode complet avec Hugo Duminil-Copin, médaille Fields 2022 👉 https://www.youtube.com/@alafrench\n\n#Mathématiques #Psychologie #Intuition #Science #ALaFrench #Shorts",
+      "duration": "PT44S",
+      "published_at": "2026-12-09T20:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/1DaDDToLGAE/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "bQNcXW76NRU",
+      "title": "Ses pages de maths, qui les a vraiment lues ?",
+      "description": "Un matin, Hugo Duminil-Copin se demande combien de personnes ont lu les milliers de pages qu'il a écrites. Sa réponse : il ne travaillait pas assez la transmission, alors que les maths servent à tout le monde.\n\nÉpisode complet avec Hugo Duminil-Copin, médaille Fields 2022 👉 https://www.youtube.com/@alafrench\n\n#Mathématiques #Transmission #Science #MédailleFields #ALaFrench #Shorts",
+      "duration": "PT1M6S",
+      "published_at": "2026-12-09T18:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/bQNcXW76NRU/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "-XWahkFbyn4",
+      "title": "Les échecs, premier métier remplacé par l'IA ?",
+      "description": "Les échecs passent pour le premier métier remplacé par l'IA. Pourtant, il y a aujourd'hui environ 1 800 grands maîtres, contre 500 il y a 20 ans, et Hugo Duminil-Copin y voit une piste pour les maths.\n\nÉpisode complet avec Hugo Duminil-Copin, médaille Fields 2022 👉 https://www.youtube.com/@alafrench\n\n#IA #Échecs #Mathématiques #Futur #ALaFrench #Shorts",
+      "duration": "PT1M2S",
+      "published_at": "2026-12-09T16:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/-XWahkFbyn4/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "QVnKqCWn3v8",
+      "title": "Son directeur : « Aucun sens que ça marche »",
+      "description": "Hugo Duminil-Copin va montrer sa preuve à son directeur de thèse, qui lui répond qu'il n'y a aucun sens que ça marche. Une heure plus tard, il revient : il l'a refaite lui-même, et elle marche.\n\nÉpisode complet avec Hugo Duminil-Copin, médaille Fields 2022 👉 https://www.youtube.com/@alafrench\n\n#Mathématiques #Thèse #Recherche #MédailleFields #ALaFrench #Shorts",
+      "duration": "PT43S",
+      "published_at": "2026-12-09T11:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/QVnKqCWn3v8/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "Yh4RHqAhr18",
       "title": "Pythagore raterait le brevet de maths",
       "description": "Pour Hugo Duminil-Copin, les grands mathématiciens de l'Antiquité étaient beaucoup moins performants en maths qu'un élève de collège d'aujourd'hui. Pas par manque de génie : il y a 2 500 ans de maths qui ont avancé depuis.\n\nÉpisode complet avec Hugo Duminil-Copin, médaille Fields 2022 👉 https://www.youtube.com/@alafrench\n\n#Mathématiques #Pythagore #Histoire #Éducation #ALaFrench #Shorts",
@@ -35,6 +71,15 @@
       "duration": "PT1M14S",
       "published_at": "2026-12-08T20:30:14Z",
       "thumbnail": "https://i.ytimg.com/vi/JspFb6DqGHE/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "f-5VRgzVKjk",
+      "title": "5 ans de recherche, l'IA répond en 2 pages",
+      "description": "Un ami mathématicien de Hugo Duminil-Copin a soumis à une IA, presque par blague, le problème sur lequel il travaillait depuis 5 ans. Elle a répondu par une preuve de deux pages.\n\nÉpisode complet avec Hugo Duminil-Copin, médaille Fields 2022 👉 https://www.youtube.com/@alafrench\n\n#IA #Mathématiques #Recherche #LLM #ALaFrench #Shorts",
+      "duration": "PT55S",
+      "published_at": "2026-12-08T16:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/f-5VRgzVKjk/hqdefault.jpg",
       "tags": []
     },
     {

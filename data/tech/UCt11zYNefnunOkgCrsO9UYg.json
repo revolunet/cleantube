@@ -12,6 +12,24 @@
   ],
   "videos": [
     {
+      "id": "DMOCgTSWHQ8",
+      "title": "Mistral vs Amazon Ergo : Qui gagnera la guerre de l'open source ?",
+      "description": "Le 1er décembre, Amazon dévoile Ergo, un modèle d’IA aux poids ouverts qui surclasse Mistral sur plusieurs benchmarks de code publiés par Amazon. Dès le lendemain, AWS annonce le déploiement de Claude directement dans les data centers de ses clients. En 48 heures, Amazon vient défier Mistral sur ses deux principaux arguments : l’open source et la souveraineté.\n\nMais Mistral est loin d’être hors course. L’arrivée d’Amazon valide aussi le modèle économique de l’open source. Et la véritable souveraineté ne se résume pas à héberger des données sur le sol européen, mais à maîtriser les technologies et les compétences.\n\nDans cet épisode, avec Quentin Adam, CEO de Clever Cloud, et Arthur Renard, chercheur en machine learning, on décrypte la stratégie d’Amazon, la bataille des puces, l’industrialisation de l’IA et les limites du cloud souverain. On débat aussi de la dépendance technologique de l’Europe et de sa capacité à rester compétitive face aux géants américains et chinois.\n\n🌵 AFTER HACIENDA — Paris | 18 décembre à 19h\nApéro, tech et networking entre fondateurs et passionnés.\n👉 https://luma.com/tee4pj91\n\n===================\n⏱️ DANS CET ÉPISODE :\n===================\n00:00 — Sommaire\n02:08 — Ergo : Amazon lâche un modèle géant en open source gratuit\n03:57 — Mistral est-il déjà dépassé par Ergo ?\n07:42 — [Sponsor] : Aircall, gérez vos appels avec un agent IA !\n09:44 — Trainium : quand Amazon refuse de laisser Nvidia gagner\n13:08 — Puces IA : vitesse, coût industriel et fin du mythe local\n17:57 — L'IA réindustrialise : il faut que les puces tournent en continu\n21:21 — AWS cloud souverain en Europe : vraie protection ou illusion ?\n26:08 — Turquie, Brésil : l'illusion de souveraineté pour les pays du Sud\n28:10 — Les États-Unis couperaient-ils l'accès à l'IA en Europe ?\n30:11 — Monopoles tech : quand le capitalisme américain devient toxique\n33:52 — Capitalisme de connivance : même poison en France qu'aux États-Unis\n36:08 — Champion unique ou compétition : le dilemme de l'IA européenne\n39:01 — Libéralisme économique : le seul rempart contre la dérive politique\n\n==================\n📍NOS PARTENAIRES :\n==================\nAIRCALL, la solution de téléphonie avec agents vocaux IA qui répondent à vos appels et libèrent vos équipes. https://get.aircall.io/v64ccg - 15% de réduction sur un plan annuel\n\n=============\n🌶️ LES INVITÉS :\n=============\nQuentin Adam - https://www.linkedin.com/in/waxzce/\nArthur Renard - https://www.linkedin.com/in/arthurenard/\nCarlos Diaz - https://www.linkedin.com/in/carlosdiazprofile/\n\n===========\n🛍️ BOUTIQUE :\n===========\nMerch officiel de Silicon Carne : https://siliconcarne-shop.fourthwall.com/\n\n========================\n❤️ LIKE, FOLLOW & PARTAGE\n========================\n👍🏽 N'oublie pas de liker et partager si tu as aimé cette vidéo \n🌵 Rejoins L'Hacienda https://siliconcarne.substack.com/subscribe\n😵 Suis-nous sur X https://twitter.com/siliconcarnesf\n📸 Suis-nous sur Insta https://www.instagram.com/siliconcarne_\n🇨🇳 Suis-nous sur TikTok https://www.tiktok.com/@siliconcarne_\n📪 La newsletter https://siliconcarne.substack.com\n🎧 L'émission est également disponible en podcast : https://smartlink.ausha.co/silicon-carne-un-peu-de-picante-dans-la-tech/",
+      "duration": "PT40M5S",
+      "published_at": "2026-12-10T17:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/DMOCgTSWHQ8/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "IyFc5evvLSE",
+      "title": "INSIDERS - IA : un œuf met ChatGPT en échec !",
+      "description": "Un œuf lâché sur une moquette : va-t-il se casser ?\n\nUne question toute simple qui révèle une limite des modèles d'intelligence artificielle fondés sur le langage.\n\nDans INSIDERS, Jennifer Prendki, ancienne responsable chez Google DeepMind, explique pourquoi comprendre le monde physique demande autre chose que des mots.\n\n🎬 Découvrez le quatrième épisode d'INSIDERS sur YouTube !\n\n#INSIDERS #SiliconCarne #IntelligenceArtificielle #DeepMind",
+      "duration": "PT34S",
+      "published_at": "2026-12-10T11:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/IyFc5evvLSE/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "8SpR7Oqvl6s",
       "title": "INSIDERS - Y Combinator : \"Pourquoi ils me refusent ?\"",
       "description": "Y Combinator, l'accélérateur qui fait rêver les entrepreneurs du monde entier. Chloé Roumengas rêve d'y entrer, tandis que les candidatures répétées n'ont pas encore porté leurs fruits de l'autre côté.\n\nDans INSIDERS, direction San Francisco pour découvrir les coulisses de YC… et tenter de comprendre pourquoi la sélection est si redoutable.\n\nEpisode disponible sur Youtube et en podcast.",

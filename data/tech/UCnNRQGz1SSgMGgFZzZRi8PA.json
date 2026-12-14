@@ -11,6 +11,15 @@
   ],
   "videos": [
     {
+      "id": "VYw8-sdmmnU",
+      "title": "J'ai transformé une cible Decathlon en borne d'arcade",
+      "description": "J'ai transformé une vraie cible de fléchettes en borne qui compte les points toute seule, avec 3 caméras, un Raspberry Pi 5 et ma propre IA de détection.\n\n🎯 Ma découpeuse laser xTool P3 👉 https://social.xtool.com/4eJAHyr\n\n🎁 Concours : 400 € de carte cadeau Kubii à gagner, ça se passe sur mon Instagram 👉 https://www.instagram.com/p/Dg5Df8Yl9Sv/?img_index=1\n\n\n⸻\n🧩 Dans cette vidéo\nTout part d'une cible décathlon à 30€, classique. J'imprime en 3D un arceau pour tenir les 3 caméras, je découpe la borne au laser, puis j'ajoute deux écrans, des LED et du son. Ensuite, le gros morceau : apprendre à l'ordi à voir où tombe chaque fléchette. J'ai entraîné ma propre IA sur plus de 3 800 lancers, et le score s'affiche maintenant en moins d'une demi-seconde. Il y a même 14 jeux maison dessus.\n\nLe code n'est pas encore public, j'en parle à la fin de la vidéo.\n\n⸻\n🛠️ Matériel\n\n* Raspberry Pi 5 8GB : https://link.amazon/B07f1bmrk\n* Raspberry Pi 5 4GB (version minimale) : https://link.amazon/B0idLEHze\n* Caméras USB (x3) : https://link.amazon/B02o2WwG8\n* Écran tactile 7\" : https://link.amazon/B0dKxYkfc\n* Bandeau LED RGBW : https://link.amazon/B0774mOz7\n* Carte son USB + haut-parleurs : https://www.kubii.com/fr/hat-dac-modules/3327-carte-son-usb-pour-jetson-nano-3272496306462.html\n\nMes outils :\n* Imprimante 3D Bambu Lab A1 : https://tidd.ly/4g2jPUa\n* Imprimante 3D Bambu Lab H2D : https://tidd.ly/4tWOsjR\n* Découpeuse laser xTool P3 : https://social.xtool.com/4eJAHyr\n* Fer à souder : https://link.amazon/B0aMjpjGH\n* Filament d'impression 3D : https://link.amazon/B02QEirgG\n* Fichier de l'arceau caméras (gratuit, MakerWorld) : https://makerworld.com/fr/models/1124401-ommo-dartboard-ring-for-autodarts#profileId-2256845\n\nCertains liens sont affiliés : si tu passes par eux, je touche une petite commission, sans surcoût pour toi. Ça soutient la chaîne, merci !\n\n⸻\n⏱️ Chapitres\n00:00 Contexte\n00:40 Tests de reconnaissance\n02:20 Première structure\n11:00 Entrainer l’IA\n14:10 Les premiers résultats\n14:50 Fixation finale\n\n⸻\n📱 Me suivre\nInstagram (coulisses et prototypes) 👉 https://www.instagram.com/enzo.emakerz\nTikTok 👉 https://www.tiktok.com/@emakerz\n🎹 Mes formations (Macro Pad, KiCad) 👉 https://www.emakerz.com/boutique\n\nMontage : LeBricotoleur\n\n#raspberrypi #impression3d #flechettes\n\n58,6k",
+      "duration": "PT17M44S",
+      "published_at": "2026-12-13T14:07:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/VYw8-sdmmnU/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "kMkSsOmDm78",
       "title": "Attends de voir quand je l’allume !￼",
       "description": "J'ai fabriqué un Stabilo géant de 85 cm et... il s'allume !\n\nTout est imprimé en 3D sur ma @BambuLab  H2D. Si toi aussi tu veux imprimer des projets comme ça, le lien de l'imprimante est dans ma bio Instagram ou ici : https://tidd.ly/4jVbLqB\n\n#bambulab #impression3d #lampe #diy #bambulabh2d",

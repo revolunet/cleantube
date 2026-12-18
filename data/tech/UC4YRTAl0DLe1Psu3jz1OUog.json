@@ -11,6 +11,51 @@
   ],
   "videos": [
     {
+      "id": "fE-TTN074M0",
+      "title": "Une ligne dans 50 pages peut tout changer",
+      "description": "Dans un dossier médical de 50 pages, une seule ligne peut dire qu'un patient a déjà été irradié. L'outil d'IA de Julien Welmant l'aide à ne pas la rater, et lui fait gagner une heure à une heure et demie par jour.\nÉpisode complet avec le Dr Julien Welmant 👉 https://www.youtube.com/watch?v=3xla1L5JSbI\n#IA #Médecine #Santé #Radiothérapie #ALaFrench #Shorts",
+      "duration": "PT1M12S",
+      "published_at": "2026-12-18T18:30:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/fE-TTN074M0/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "nrbHNOhdev4",
+      "title": "L'hôpital a dit non, les papis ont payé le robot",
+      "description": "Installer un robot humanoïde dans un bunker de radiothérapie ? L'hôpital refuse de payer. Une cagnotte, des petits dons et une mairie réunissent 160 000 €.\nÉpisode complet avec le Dr Julien Welmant 👉 https://www.youtube.com/watch?v=3xla1L5JSbI\n#Robot #Hôpital #Cagnotte #Enfants #ALaFrench #Shorts",
+      "duration": "PT1M28S",
+      "published_at": "2026-12-18T18:15:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/nrbHNOhdev4/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "ptM-gPa22cM",
+      "title": "Un PC à 90 000 € parce qu'il est « médical »",
+      "description": "Une station de planification de traitement coûte 90 000 €, un dictaphone médical 250 € par mois. Avec des outils ouverts comme Whisper, une clinique peut reprendre la main.\nÉpisode complet avec le Dr Julien Welmant 👉 https://www.youtube.com/watch?v=3xla1L5JSbI\n#Santé #Logiciel #IA #OpenSource #ALaFrench #Shorts",
+      "duration": "PT56S",
+      "published_at": "2026-12-18T18:10:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/ptM-gPa22cM/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "ZgA71z7t2kg",
+      "title": "Ils portaient de l'uranium dans leur blouse",
+      "description": "Les pionniers de la radioactivité gardaient un caillou radioactif dans la poche. Trois semaines plus tard : une brûlure. C'est de là qu'est née l'idée de la radiothérapie, et de ses séances une fois par jour.\nÉpisode complet avec le Dr Julien Welmant 👉 https://www.youtube.com/watch?v=3xla1L5JSbI\n#Histoire #Radioactivité #Science #Radiothérapie #ALaFrench #Shorts",
+      "duration": "PT54S",
+      "published_at": "2026-12-18T18:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZgA71z7t2kg/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "z_bTsqNDx2Q",
+      "title": "L'IA croyait que la règle était la tumeur",
+      "description": "Une IA entraînée à reconnaître les tumeurs de la peau avait surtout appris à repérer… la règle que les dermatologues posent à côté des lésions suspectes. Un cas d'école d'overfitting.\nÉpisode complet avec le Dr Julien Welmant 👉 https://www.youtube.com/watch?v=3xla1L5JSbI\n#IA #Overfitting #Dermatologie #MachineLearning #ALaFrench #Shorts",
+      "duration": "PT41S",
+      "published_at": "2026-12-18T17:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/z_bTsqNDx2Q/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "Wh7JM32iYcg",
       "title": "« Je préfère mourir avec mon violon à la main »",
       "description": "Traiter une tumeur près de l'œil ou de l'oreille, c'est faire des compromis. Un patient musicien a fait son choix : garder son oreille, quoi qu'il arrive.\nÉpisode complet avec le Dr Julien Welmant 👉 https://www.youtube.com/watch?v=3xla1L5JSbI\n#Cancer #Radiothérapie #Médecine #Musique #ALaFrench #Shorts",

@@ -12,6 +12,15 @@
   ],
   "videos": [
     {
+      "id": "X0pXVZbKZpE",
+      "title": "Sont-ils tous fous ?!",
+      "description": "Meta construit Hyperion, un data center qui devrait monter jusqu'à cinq gigawatts. Posé sur Paris, il traverserait presque la ville du nord au sud. Et ce n'est qu'un projet parmi d'autres : cette année, les géants de l'IA dépensent près de 2 milliards de dollars par jour, 83 millions par heure, plus du double de l'an dernier.\n\nSauf qu'une question toute simple reste sans réponse : si on double le calcul, combien d'intelligence obtient-on en plus ? Les dépenses se mesurent au watt et au dollar près. Les progrès se constatent à chaque nouveau modèle. Mais la formule qui relie les deux, personne ne l'a. Même Dario Amodei, le patron d'Anthropic, doit réserver ses data centers un à deux ans à l'avance, sans savoir ce que ses modèles sauront faire d'ici là.\n\nParce que le calcul n'explique pas tout. Avec le même modèle, GPT-6 Astra, il suffit de changer le logiciel qui le fait travailler pour passer de 62,7 % à 98,6 % de réussite sur ARC-AGI-3, et pour moins cher. Et surtout, l'intelligence n'a pas d'unité. Dès 1905, Alfred Binet prévenait que son test classait les capacités sans les mesurer ; selon moi, toute l'industrie de l'IA vit encore dans cette phrase. Quand un indice donne 150 à GPT-5 et 130 à Claude 3.5 Sonnet, GPT-5 n'est pas 15 % plus intelligent pour autant.\n\nQue mesurent vraiment les géants de l'IA quand ils prévoient leurs progrès ? Pourquoi la comparaison entre GPT-4 et GPT-5 ne suffit-elle pas ? Que vaut la règle graduée de METR, qui compte en heures de travail d'un expert ? Et si l'IA demande de moins en moins de calcul, pourquoi les data centers continuent-ils de grossir ?\n\nCette vidéo ne dit pas que les géants de l'IA avancent au hasard. Elle explique pourquoi leurs milliards sont un pari réfléchi, mais un pari quand même : on sait ce que coûte le calcul, pas combien d'intelligence il y aura au bout.\n\n#IntelligenceArtificielle #DataCenter #Meta",
+      "duration": "PT19M21S",
+      "published_at": "2026-12-20T08:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/X0pXVZbKZpE/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "6D6Dewg9YU0",
       "title": "Les milliardaires de la tech vont-ils abandonner l’humanité ?",
       "description": "Et si les géants de la tech finissaient par se détacher économiquement, voire physiquement, du reste de l'humanité ?\n\nDerrière les projets de data centers spatiaux, j'entrevois un risque de fracture entre ceux qui maîtrisent l'intelligence artificielle et ceux qui en dépendent.\n\nC'est aussi pour cette raison que je défends une vision décentralisée de l'IA, au profit de chacun.\n\n#ia #intelligenceartificielle #elonmusk #espace #datacenter #decentralisation #gan #grandanglenova #richarddetente",

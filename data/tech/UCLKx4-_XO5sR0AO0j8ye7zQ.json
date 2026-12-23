@@ -11,6 +11,15 @@
   ],
   "videos": [
     {
+      "id": "z-6O3LVcvqw",
+      "title": "Pourquoi Claude devient de plus en plus mauvais",
+      "description": "✉️  Rejoindre ma newsletter: https://sharma.fr/Newsletter?utm_source=youtube&utm_campaign=claude-contexte\n📅 S'inscrire en liste d'attente de mes workshops privés: https://sharma.fr/masterclass-privees?utm_source=youtube&utm_campaign=claude-contexte\n\nAu début d'une conversation, Claude est excellent. Puis il oublie ce que vous avez dit, se contredit et finit par dire un peu n'importe quoi. Le problème ne vient pas de Claude, mais de sa fenêtre de contexte qui se remplit. Je vous montre comment la gérer pour qu'il reste au maximum de ses capacités, sans gaspiller vos tokens.\n\nDans cette vidéo :\n- ce qu'est la fenêtre de contexte, et pourquoi Claude perd le fil quand elle se remplit\n- mon repère des 40 %, et comment afficher où vous en êtes\n- /compact : quand l'utiliser, et ce qu'il vous fait perdre\n- les checkpoints : un dossier et un CLAUDE.md pour les projets qui durent\n- 5 réflexes pour remplir le contexte moins vite (fork, un sujet par conversation, dossiers, sous-agents, connecteurs)\n\n00:00 Introduction\n00:57 La fenêtre de contexte, c'est quoi ?\n01:36 Mon repère essentiel\n02:45 Projets courts : /compact\n04:45 Les dangers du /compact\n05:33 Projets longs : checkpoint\n09:44 Compact ou checkpoint : comment choisir\n10:33 Dupliquer une conversation (fork)\n11:02 Une conversation = un seul sujet\n12:44 Les sous-agents\n13:54 Le danger silencieux : MCP et skills\n14:51 Conclusion\n\nMES AUTRES COMPTES:\n🌍  Mon site web - https://sharma.fr/site?utm_source=youtube&utm_campaign=claude-contexte\n👨‍💻  Linkedin - https://sharma.fr/linkedin?utm_source=youtube&utm_campaign=claude-contexte\n📱  TikTok - https://sharma.fr/tiktok?utm_source=youtube&utm_campaign=claude-contexte\n🐦  Twitter - https://sharma.fr/twitter?utm_source=youtube&utm_campaign=claude-contexte\n📸  Instagram - https://sharma.fr/instagram?utm_source=youtube&utm_campaign=claude-contexte",
+      "duration": "PT15M26S",
+      "published_at": "2026-12-23T16:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/z-6O3LVcvqw/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "MNF45JGiIE4",
       "title": "J'ai testé Muse, l'agent IA de Meta : il me connaît déjà",
       "description": "Muse, le nouvel agent IA de Meta, est arrivé en France le 7 décembre avec une mascotte hyper mignonne. J'ai passé 24 heures à le tester, et je ressens un léger malaise : il est presque trop puissant, et c'est Meta qui est derrière.\n\nEt vous, vous l'avez déjà activé ou pas encore ? Dites-le en commentaire.\n\nSource : https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/\n\n#muse #meta #agentia #ia #instagram",

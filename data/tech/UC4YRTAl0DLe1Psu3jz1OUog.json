@@ -11,6 +11,96 @@
   ],
   "videos": [
     {
+      "id": "lJN8sbuxkXA",
+      "title": "Il efface la prod 30 min avant le ministre",
+      "description": "Une demi-heure avant de présenter le nouveau site au ministre de la Culture, il croit supprimer sa base de dev. C'était la prod.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CTO #Dev #MySQL #Bug #TechRocks #ALaFrench #Shorts",
+      "duration": "PT1M17S",
+      "published_at": "2026-12-26T21:01:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/lJN8sbuxkXA/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "2eKLAu98H1o",
+      "title": "Son patron lui présente… son remplaçant",
+      "description": "Il gère 80 développeurs quand le patron le convoque avec ses managers. Dans le bureau, un inconnu : c'est le nouveau CTO.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CTO #Management #Startup #Travail #TechRocks #ALaFrench #Shorts",
+      "duration": "PT1M4S",
+      "published_at": "2026-12-26T21:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/2eKLAu98H1o/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "Cc1nV5ty27A",
+      "title": "Une seule fonction bloque toutes les commandes",
+      "description": "Il remplace une petite fonction, isValid, qui a l'air de juste vérifier une commande. Le lendemain, plus aucun colis ne part de l'entrepôt.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Refactoring #CTO #Dev #Code #TechRocks #ALaFrench #Shorts",
+      "duration": "PT1M19S",
+      "published_at": "2026-12-26T20:59:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/Cc1nV5ty27A/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "0VrrtLbqhh0",
+      "title": "Serveurs inondés : il y va pieds nus",
+      "description": "La Seine monte et la salle informatique de la radio est en sous-sol. Ils enlèvent leurs chaussures et vont sauver les serveurs, les pieds dans l'eau, au milieu des câbles électriques.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Serveurs #Seine #CTO #Infra #TechRocks #ALaFrench #Shorts",
+      "duration": "PT1M16S",
+      "published_at": "2026-12-26T20:59:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/0VrrtLbqhh0/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "1Ao_aDvR8QQ",
+      "title": "Le président de VLC pose 1 question aux patrons",
+      "description": "Des entreprises du CAC 40 veulent « faire un truc IA ». Jean-Baptiste Kempf leur demande d'abord si leur CTO siège au board.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CTO #IA #CAC40 #DSI #TechRocks #ALaFrench #Shorts",
+      "duration": "PT49S",
+      "published_at": "2026-12-26T20:58:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/1Ao_aDvR8QQ/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "68QLiBz86M8",
+      "title": "4 heures de code par jour, et je suis content",
+      "description": "Quand Jean-Baptiste Kempf dit que 4 heures de code par jour lui suffisent, il vexe des gens. Le reste part en mails, en réunions et en interruptions.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Code #Productivité #Dev #Flow #TechRocks #ALaFrench #Shorts",
+      "duration": "PT46S",
+      "published_at": "2026-12-26T20:57:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/68QLiBz86M8/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "LKkA3Pvhxqs",
+      "title": "Tous les PC buggent quand il passe à côté",
+      "description": "Une nouvelle recrue arrive, et les ordinateurs se mettent à bugger sur son passage. Une histoire de magnétisme ? Céline Bayer se pose encore la question.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CTO #Bug #Informatique #Bureau #TechRocks #ALaFrench #Shorts",
+      "duration": "PT52S",
+      "published_at": "2026-12-26T20:57:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/LKkA3Pvhxqs/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "qevHCDD5FtU",
+      "title": "48 mois de travail prévus, il l'a fait en 4",
+      "description": "Le client pensait que la migration prendrait 48 mois, il l'a terminée seul en 4. À la fin, on lui a dit qu'il n'y avait plus de mission pour lui.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Dev #Freelance #Migration #CTO #TechRocks #ALaFrench #Shorts",
+      "duration": "PT38S",
+      "published_at": "2026-12-26T20:56:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/qevHCDD5FtU/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "T48m0xblW1M",
+      "title": "CTO, c'est Claude Technology Officer ?",
+      "description": "L'IA écrit le code, alors à quoi sert encore un CTO ? À comprendre le métier, répond Jean-Baptiste Kempf : si on demande n'importe quoi à Claude, il fait n'importe quoi.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CTO #IA #Claude #Produit #TechRocks #ALaFrench #Shorts",
+      "duration": "PT57S",
+      "published_at": "2026-12-26T20:55:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/T48m0xblW1M/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "7OniKmvhzfY",
+      "title": "Sa démo plante 1 fois sur 2 chez les géants",
+      "description": "San Francisco, 2014 : Mehdi Medjaoui présente Webshell avec une clé 3G et une démo qui marche une fois sur deux. Ses associés la surveillent depuis la France, avec 9 heures de décalage.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Startup #Demo #SanFrancisco #API #TechRocks #ALaFrench #Shorts",
+      "duration": "PT1M5S",
+      "published_at": "2026-12-26T20:54:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/7OniKmvhzfY/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "s2l1zSVFPjQ",
       "title": "Cadeau de Noël ALaFrench : le Dwich Quizz! #conférence3Décembre",
       "description": "Le Dwich Quiz débarque en live ! Le Burger Quiz version À la French : culture tech française, mauvaise foi assumée, arbitrage totalement injuste et deux équipes prêtes à tout pour repartir avec… des disquettes. 🥖💻\n\nEnregistré en public le 3 Décembre lors de la Conférence \"à la French\", cet épisode spécial oppose la Team Cornichon à la Team Moutarde, emmenées par deux capitaines qui ne connaissent absolument pas les questions à l’avance : Jean-Baptiste Kempf (Kyber, VLC) et Steeve Morin (ZML), accompagnés de quatre candidats tirés au sort de manière presque très aléatoire dans la salle.\n\nAu programme : des anecdotes sur VLC et le Minitel, un quiz Start-up ou Fromage ?, les perles du Journal Officiel, des pires excuses de devs en prod le vendredi à 18h, des estimations improbables et un débat express sur la pub sur Wikipédia et l’IA.\n\n⏱️ Chapitres :\n00:00 – Intro & générique À la French\n00:23 – Tirage au sort (très « random ») des candidats\n03:20 – Manche 1 : Culture Tech & Informatique française (VLC, Minitel, Ariane 5, Caml, Fabrice Bellard…)\n11:25 – Changement d’équipes arbitraire (parce que la vie est injuste)\n11:40 – Manche 2 : Start-up ou Fromage ? & Journal Officiel ou Fake News ?\n15:08 – Manche 3 : Le Pain Surprise (énigmes au buzzer)\n17:13 – Manche 4 : La Pire Réponse (prod le vendredi, Cloud Souverain, Rust & RGPD)\n20:45 – Manche 5 : Les Estimations (TGV, Station F, Pi, GitHub, Boot2Docker & baguette)\n25:42 – Finale : Pour ou Contre en 30 secondes (Wikipédia avec de la pub & l'IA face aux devs)\n28:30 – Score final et remise des disquettes\n\n🎙️ À propos d'À la French :\nLe podcast tech qui met en lumière la culture informatique, l'open source et celles et ceux qui font la tech en France.\n\n🔗 Discord / Communauté : https://discord.gg/alafrench\n\n💬 Et vous, vous étiez Team Cornichon ou Team Moutarde ? Dites-nous en commentaire quelle question vous a le plus piégé !\n\n#ALaFrench",

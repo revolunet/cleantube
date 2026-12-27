@@ -12,6 +12,15 @@
   ],
   "videos": [
     {
+      "id": "J2-AyUj8fb0",
+      "title": "On créé un VRAI robot IA de 0.",
+      "description": "Avec le HP OmniBook Ultra 16 et sa NVIDIA RTX Spark, j'ai enfin construit mon propre robot compagnon ! J'en rêvais depuis toujours, et il fonctionne à 100 % sur de l'IA locale, en temps réel.\n\nCollaboration commerciale avec HP, le PC est ici  → https://bit.ly/4ka3a2h\n\nOn fabrique un robot de compagnie de zéro et je ne pensais pas finir par dire bonne nuit à une lampe.\n\nJe te présente Kumo. J’ai dessiné et imprimé ses pièces en 3D, soudé les fils et installé les moteurs, la caméra et le micro. Les modèles d’intelligence artificielle tournent en local sur le PC.\n\nQuand Kumo me dit qu’il me voit, comment savoir s’il me voit vraiment ? On passe aux tests. J’ai même demandé à une autre IA de lui faire passer un examen. Et j’ai gardé les ratés.\n\nEt toi, tu pourrais t’attacher à un robot ?\n\n00:00 Mon meilleur ami est une lampe\n01:23 Peut-on s’attacher à un robot ?\n03:32 Pourquoi donner un corps à une IA ?\n06:01 Mes premiers croquis de Kumo\n07:37 Je modélise et j’imprime les pièces en 3D\n11:27 Moteurs, caméra, micro : je branche tout\n15:34 Kumo bouge pour la première fois\n17:08 Comment Kumo m’écoute et me répond\n18:48 Que garde-t-il de nos conversations ?\n20:36 Kumo, est-ce que tu me vois ?\n22:35 Comment lui apprendre à suivre un objet\n24:53 Kumo monte la garde\n27:18 Comment l’IA commande les moteurs\n29:46 Une autre IA teste Kumo\n32:36 Pourquoi je me suis attaché à Kumo\n34:40 Apprendre à avancer par renforcement\n35:48 Et si on essayait de le faire sauter ?\n\nSources et crédits de certains extraits montés :\nRobocurve, Six Easy Tasks : https://robocurve.org/blog/six-easy-tasks/ — CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/\nLeRobot / Hugging Face : https://huggingface.co/datasets/huggingface/documentation-images/tree/main/lerobot — CC BY-NC-SA 4.0 : https://creativecommons.org/licenses/by-nc-sa/4.0/\nAutres extraits : OpenAI et Apple.",
+      "duration": "PT36M40S",
+      "published_at": "2026-12-27T11:35:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/J2-AyUj8fb0/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "GDQJ_Hio4EU",
       "title": "C’est quoi la réalité finalement ?",
       "description": "C’est quoi la réalité finalement ?\n\n@higgsfield.ai #higgsfieldcreator",

@@ -11,6 +11,51 @@
   ],
   "videos": [
     {
+      "id": "OUoN13jFGbs",
+      "title": "La vérité sur un candidat ? 1 200 balles",
+      "description": "Quand on l'appelle pour une prise de références, Jean-Baptiste Kempf sait que la décision est déjà prise. Alors le vrai avis devient payant.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Recrutement #Références #RH #Humour #TechRocks #ALaFrench #Shorts",
+      "duration": "PT41S",
+      "published_at": "2026-12-27T20:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/OUoN13jFGbs/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "ZsSZAHPmgGg",
+      "title": "Le candidat trop confiant : elle l'a embauché",
+      "description": "Le candidat est si à l'aise que c'est limite s'il ne met pas les pieds sur la table. Elle hésite, puis l'embauche : elle en a tiré une leçon.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Recrutement #Entretien #Management #CTO #TechRocks #ALaFrench #Shorts",
+      "duration": "PT56S",
+      "published_at": "2026-12-27T19:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZsSZAHPmgGg/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "xnwuNY5kRyA",
+      "title": "Un calcul de tête sauve son plus beau contrat",
+      "description": "Le client demande combien de données l'application va envoyer, et il n'y a pas réfléchi. À côté de lui, un docteur en maths commence à calculer à voix haute.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Data #Maths #CTO #Vente #TechRocks #ALaFrench #Shorts",
+      "duration": "PT56S",
+      "published_at": "2026-12-27T18:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/xnwuNY5kRyA/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "kvrCBw_hdG0",
+      "title": "Le CEO veut tout. Le CTO choisit l'ordre",
+      "description": "Le CEO veut tout faire en même temps, le CTO dans un ordre. Avec l'IA, Steeve Morin teste une idée en 2 heures au lieu de 4 jours introuvables.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CEO #CTO #IA #Startup #TechRocks #ALaFrench #Shorts",
+      "duration": "PT48S",
+      "published_at": "2026-12-27T17:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/kvrCBw_hdG0/hqdefault.jpg",
+      "tags": []
+    },
+    {
+      "id": "gHYGAen-D28",
+      "title": "Le « 10x » insupportable est devenu CTO",
+      "description": "Il se croyait meilleur que tout le monde et rendait la vie impossible à son équipe. Dix ans après, il est CTO, et il regrette.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#Dev #CTO #Management #Carrière #TechRocks #ALaFrench #Shorts",
+      "duration": "PT43S",
+      "published_at": "2026-12-27T16:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/gHYGAen-D28/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "lJN8sbuxkXA",
       "title": "Il efface la prod 30 min avant le ministre",
       "description": "Une demi-heure avant de présenter le nouveau site au ministre de la Culture, il croit supprimer sa base de dev. C'était la prod.\n\nÉpisode complet 👉 https://www.youtube.com/watch?v=AHP8WD-0gIk\n\n#CTO #Dev #MySQL #Bug #TechRocks #ALaFrench #Shorts",

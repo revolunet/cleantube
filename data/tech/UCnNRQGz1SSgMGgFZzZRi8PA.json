@@ -11,6 +11,15 @@
   ],
   "videos": [
     {
+      "id": "DvQY_iB42Mk",
+      "title": "Tous mes projets de 2026",
+      "description": "Tout ce que j'ai fabriqué en 2026, du plus stupide au un peu moins stupide. Il y a encore eu d'autres projets, mais j'ai choisi les plus fun.\nMerci d'avoir suivi tout ça cette année, et l'année prochaine ça va pas s'arranger.\n#maker #diy #impression3d #electronique",
+      "duration": "PT53S",
+      "published_at": "2026-12-31T09:30:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/DvQY_iB42Mk/hqdefault.jpg",
+      "tags": []
+    },
+    {
       "id": "93ywsoT4IY0",
       "title": "Stylo 4 couleurs d’1 mètre",
       "description": "J'ai rouvert mon stylo 4 couleurs géant pour lui ajouter un truc qu'un vrai Bic ne pourra jamais faire. Des potentiomètres de table de mixage derrière chaque curseur, des LED adressables enroulées à l'intérieur et une Arduino pour faire le lien entre les deux. Je te laisse voir le résultat jusqu'au bout.\n#impression3d #arduino #electronique #diy #bic",
